@@ -1,5 +1,6 @@
 # 🐧 Module 1: Introduction to Operating Systems
 
+
 # 📖 Overview
 
 This module introduces operating systems and their importance in managing computer hardware and software. It explains how operating systems allow users to interact with computers, manage files, execute applications, and control system resources. It also introduces the role of operating systems in cybersecurity, where understanding system functionality is essential for identifying vulnerabilities, managing permissions, and protecting information.
