@@ -1,5 +1,6 @@
 # 🐧 Module 2: The Linux Operating System
 
+
 # 📖 Overview
 
 Linux is an open-source operating system widely used in cybersecurity, servers, cloud computing, and system administration. It provides users with tools to manage files, execute commands, configure systems, and monitor activities.
